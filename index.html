@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Uma Mensagem</title>
+<style>
+body {
+    background-color: black;
+    color: #00ff9d;
+    font-family: monospace;
+    padding: 30px;
+    font-size: 20px;
+}
+</style>
+</head>
+<body>
+
+<div id="terminal"></div>
+
+<script>
+const mensagens = [
+    "Iniciando sistema...",
+    "",
+    "Detectando sentimentos...",
+    "",
+    "while (coração_batendo) {",
+    "    desejar_o_bem(pra_você);",
+    "}",
+    "",
+    "Loop infinito ativo...",
+    ""
+];
+
+let i = 0;
+
+function escrever() {
+    const terminal = document.getElementById("terminal");
+    terminal.innerHTML += mensagens[i] + "<br>";
+    i++;
+
+    if (i >= mensagens.length) {
+        i = 0;
+        terminal.innerHTML += "<br>";
+    }
+}
+
+setInterval(escrever, 900);
+</script>
+
+</body>
+</html>
